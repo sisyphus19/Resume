@@ -1,0 +1,85 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}[SmallCapsFont={Latin Modern Roman Caps}]
+\usepackage[margin=0.45in,top=0.4in,bottom=0.3in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{microtype}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\large\scshape}{}{0em}{}[\vspace{-0.6em}\rule{\linewidth}{0.5pt}]
+\titlespacing*{\section}{0pt}{3pt}{2pt}
+\setlist[itemize,1]{leftmargin=1.1em,itemsep=0pt,topsep=1pt,parsep=0pt,label=\textbullet}
+\setlist[itemize,2]{leftmargin=1.3em,itemsep=0pt,topsep=0pt,parsep=0pt,label=$\circ$}
+\newcommand{\hd}[2]{\textbf{#1}\hfill #2}
+\newcommand{\sub}[1]{{\small\textit{#1}}}
+\begin{document}
+\fontsize{9.7}{11.4}\selectfont
+{\LARGE\bfseries Atharv Shah}\hfill {\small Noida, India}\\[1pt]
+{\small \href{mailto:atharv.shah021@gmail.com}{atharv.shah021@gmail.com} \quad|\quad +91-9315394135 \hfill
+\href{https://github.com/sisyphus19}{GitHub} \quad|\quad \href{https://www.linkedin.com/in/atharv-shah-378082320/}{LinkedIn}}
+
+\section{Education}
+\begin{itemize}
+\item \hd{The LNM Institute of Information Technology (LNMIIT)}{Jaipur, India}\\
+\sub{Bachelor of Technology --- Communication and Computer Engineering; 2023--2027; CGPA: 7.19/10}
+\item \textbf{White Leaf Public School} \sub{\ CBSE --- Class XII; 91.60\%}\hfill India
+\item \textbf{Indus Valley Public School} \sub{\ CBSE --- Class X; 95.30\%}\hfill India
+\end{itemize}
+
+\section{Technical Skills}
+\begin{itemize}
+\item \textbf{Languages:} Python, SQL, Bash
+\item \textbf{ML / AI:} PyTorch, scikit-learn, Computer Vision, CNNs, NLP, RAG, Reinforcement Learning, Anomaly Detection
+\item \textbf{MLOps / DevOps:} MLflow, Docker, GitHub Actions, CI/CD, Model Monitoring, Drift Detection, Kubernetes/Helm
+\item \textbf{Data / Cloud:} ETL/ELT, Data Pipelines, Data Quality, AWS (S3, SageMaker, Lambda, Step Functions, CloudWatch)
+\item \textbf{Databases / Frameworks:} PostgreSQL, SQL Server, DuckDB, MongoDB, Redis, Qdrant, FastAPI, pandas, OpenCV
+\end{itemize}
+
+\section{Projects}
+\begin{itemize}
+\item \hd{\href{https://github.com/sisyphus19/PaymentPulse}{PaymentPulse --- Payments Data \& MLOps Platform}}{} \sub{Python, SQL, DuckDB, scikit-learn, MLflow, Docker, GitHub Actions, AWS}
+ \begin{itemize}
+ \item \textbf{Data Pipeline:} Built an end-to-end data and ML pipeline processing 75K transactions through Bronze/Silver/Gold layers with schema validation, deduplication, quarantine handling, and dimensional modeling.
+ \item \textbf{Data Quality \& Controls:} Implemented 14 automated data-quality checks and 7 risk/control checks (100\% DQ validation, zero reconciliation delta); automated regression tests in GitHub Actions with Docker.
+ \item \textbf{Model Operations:} Productionized an Isolation Forest anomaly detector with MLflow artifacts, automated validation gates, and PSI-based drift monitoring; designed the AWS deployment (S3, SageMaker Pipelines, Lambda, Step Functions, CloudWatch).
+ \end{itemize}
+\item \hd{\href{https://github.com/sisyphus19/AlexandrAI}{AlexandrAI --- Microservice Book Recommendation \& RAG Platform}}{} \sub{Python, FastAPI, Qdrant, Redis, PostgreSQL, Docker, GitHub Actions}
+ \begin{itemize}
+ \item \textbf{Retrieval \& Ranking:} Built semantic search over 10K books (MiniLM embeddings in Qdrant) with a multi-factor re-ranker blending semantic, genre-affinity, popularity, and recency scores.
+ \item \textbf{Architecture:} Designed six FastAPI services behind a gateway with JWT auth, request-ID tracing, Prometheus metrics, and a Redis-queued LLM worker that falls back to template explanations on timeout.
+ \item \textbf{Delivery:} Dockerized with Compose, wrote Kubernetes/Helm/ArgoCD manifests, and added pytest with GitHub Actions CI.
+ \end{itemize}
+\item \hd{\href{https://github.com/sisyphus19/pokemon-blue-ai}{Pok\'emon Blue Reinforcement Learning Agent}}{} \sub{Python, PyTorch, Gymnasium, PyBoy}
+ \begin{itemize}
+ \item \textbf{Agent:} Built a Dueling DQN pipeline (experience replay, target network, $\epsilon$-greedy decay) that learns from 84$\times$84 stacked grayscale frames over 9 discrete Game Boy actions.
+ \item \textbf{Environment:} Wrote a custom Gymnasium wrapper over the PyBoy emulator that reads game memory directly for semantic state, avoiding fragile OCR.
+ \item \textbf{Reward Shaping:} Designed a shaped reward for sparse-reward gameplay (tile/map exploration, level-ups, battle wins, badges, faint penalties) with TensorBoard tracking and an evaluation script.
+ \end{itemize}
+\end{itemize}
+
+\section{Experience}
+\begin{itemize}
+\item \hd{AI Research Intern --- Breast Cancer Computer-Aided Diagnosis}{LNMIIT} \\ \sub{PyTorch, computer vision, interpretable ML; first-author manuscript submitted for publication}
+ \begin{itemize}
+ \item Designed \textbf{GrC-CAD}, an end-to-end trainable mammogram classifier combining a five-level CNN encoder with a differentiable Gaussian Information Granule Network for prototype-based, interpretable predictions.
+ \item Raised MIAS 5-fold CV AUC from 0.794 to \textbf{0.833} and cut cross-fold AUC variability by \textbf{58\%} versus a matched baseline; AUC improved from 0.710 to 0.777 on CBIS-DDSM, with only 0.75\% more parameters.
+ \item Diagnosed and fixed three training failures: distance concentration in Gaussian kernels, BatchNorm statistics mismatch during K-Means initialization, and minority-class collapse from stacked imbalance corrections.
+ \end{itemize}
+\item \hd{Software Intern --- Industrial Automation}{} \sub{\ Python, SQL, data validation}
+ \begin{itemize}
+ \item Built Python/SQL workflows integrating SQL Server data and automating extraction, cleaning, transformation, and validation for downstream analysis, using version control and maintainable engineering practices.
+ \end{itemize}
+\item \textbf{AIML Teaching Assistant} \sub{\ AI/ML laboratory sessions for 60 students}\hfill LNMIIT
+ \begin{itemize}
+ \item Taught and graded Python ML labs spanning classification, regression, clustering, CNNs, time series, search, and probabilistic reasoning.
+ \end{itemize}
+\end{itemize}
+
+\section{Leadership}
+\begin{itemize}
+\item \textbf{Coordinator, Literary Committee} --- led 30+ members; events for 500+ participants.\hfill LNMIIT
+\item \textbf{Associate Coordinator, Counselling Cell} --- ran student outreach and resource-awareness communication.\hfill LNMIIT
+\end{itemize}
+\end{document}
