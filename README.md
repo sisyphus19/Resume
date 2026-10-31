@@ -1,115 +1,79 @@
 # Atharv Shah
 
-**Noida, India**
-📧 [atharv.shah021@gmail.com](mailto:atharv.shah021@gmail.com) · 📱 +91-9315394135
+Noida, India · [atharv.shah021@gmail.com](mailto:atharv.shah021@gmail.com) · [GitHub](https://github.com/sisyphus19) · [LinkedIn](https://www.linkedin.com/in/atharv-shah-378082320/)
 
-[GitHub](https://github.com/sisyphus19) · [LinkedIn](https://www.linkedin.com/in/atharv-shah-378082320/)
-
----
-
-## Experience
-
-### AI Research Intern — Breast Cancer Computer-Aided Diagnosis
-
-**LNMIIT**
-
-*Machine learning and computer vision workflows for breast cancer analysis*
-
-* Developed reproducible Python workflows spanning image preprocessing, feature engineering, model training, quantitative evaluation, and error analysis across medical imaging datasets.
-* Investigated data/model quality and failure patterns to improve reliability and support systematic validation.
-
-### Software Intern — Industrial Automation
-
-*Python, SQL, data processing, transformation, and validation*
-
-* Developed Python/SQL workflows integrating SQL Server data and automating extraction, cleaning, transformation, and validation for downstream analysis.
-* Applied version-control and software engineering practices to deliver maintainable automation components.
-
-### AIML Teaching Assistant — LNMIIT
-
-*Taught and evaluated AI/ML laboratory sessions for 60 students*
-
-* Taught and evaluated Python-based ML implementations spanning classification, regression, clustering, neural networks/CNNs, time series, search, and probabilistic reasoning.
-
----
-
-## Projects
-
-### [PaymentPulse — Payments Data & MLOps Platform](https://github.com/sisyphus19/PaymentPulse)
-
-**Python · SQL · DuckDB · scikit-learn · MLflow · Docker · GitHub Actions · AWS**
-
-* **Data Pipeline:** Built an end-to-end data and ML pipeline processing 75K transactions through Bronze/Silver/Gold layers, implementing data curation, ETL, schema validation, deduplication, quarantine handling, and dimensional modeling.
-* **Data Quality & Controls:** Implemented 14 automated data-quality checks and 7 risk/control checks, achieving 100% DQ validation with zero reconciliation delta; automated regression testing through GitHub Actions and containerized execution with Docker.
-* **Model Operations:** Operationalized an Isolation Forest anomaly-detection workflow with behavioral feature engineering, model artifacts/metadata, automated validation gates, and PSI-based drift monitoring; designed an AWS deployment architecture using S3, SageMaker Pipelines, Lambda, Step Functions, and CloudWatch.
-
-### [BookwiseAI — Retrieval-Augmented Generation Platform](https://github.com/sisyphus19/bookwiseAI)
-
-**Python · FastAPI · LLMs · Vector Search · Docker**
-
-* **RAG Pipeline:** Built a document-grounded RAG application that ingests, indexes, retrieves, and generates responses from book content using semantic retrieval and LLM-based generation.
-* **API Deployment:** Developed a FastAPI backend and containerized the application with Docker, exposing an API-driven workflow for document retrieval and question answering.
-
-### [Pokémon Blue AI Agent](https://github.com/sisyphus19/pokemon-blue-ai)
-
-**Python · Reinforcement Learning · Search · Game AI**
-
-* **AI Agent:** Developed an AI agent capable of interpreting game state and selecting actions through programmatic interaction with the game environment.
-* **Decision Logic:** Implemented search/planning and state-processing logic to automate decision-making across exploration and battle scenarios.
-
----
-
-## Technical Skills
-
-| Area                       | Technologies                                                                                                                          |
-| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| **Programming**            | Python, SQL, Bash                                                                                                                     |
-| **ML / AI**                | Machine Learning, Anomaly Detection, Computer Vision, CNNs, NLP, RAG, Model Evaluation                                                |
-| **MLOps / DevOps**         | MLflow, Model Validation, Model Monitoring, Drift Detection, Docker, GitHub Actions, CI/CD                                            |
-| **Data / Cloud**           | ETL/ELT, Data Pipelines, Data Quality, Data Governance, Data Lineage, AWS S3, SageMaker Pipelines, Lambda, Step Functions, CloudWatch |
-| **Databases / Frameworks** | PostgreSQL, SQL Server, DuckDB, MongoDB, FastAPI, pandas, scikit-learn, OpenCV                                                        |
+📄 **Resume:** [`Atharv_Shah_Resume.pdf`](Atharv_Shah_Resume.pdf) (LaTeX source: [`Atharv_Shah_Resume.tex`](Atharv_Shah_Resume.tex))
 
 ---
 
 ## Education
 
-### The LNM Institute of Information Technology (LNMIIT)
+- **The LNM Institute of Information Technology (LNMIIT)**, Jaipur, India
+  *Bachelor of Technology, Communication and Computer Engineering; 2023–2027*
+- **White Leaf Public School**, India: *CBSE Class XII; 91.60%*
+- **Indus Valley Public School**, India: *CBSE Class X; 95.30%*
 
-**Jaipur, India**
+## Technical Skills
 
-**Bachelor of Technology — Communication and Computer Engineering**
-2023–2027
+- **Languages:** Python, SQL, Bash
+- **ML / AI:** PyTorch, scikit-learn, Computer Vision, CNNs, NLP, RAG, Reinforcement Learning, Anomaly Detection
+- **MLOps / DevOps:** MLflow, Docker, GitHub Actions, CI/CD, Model Monitoring, Drift Detection, Kubernetes/Helm
+- **Data / Cloud:** ETL/ELT, Data Pipelines, Data Quality, AWS (S3, SageMaker, Lambda, Step Functions, CloudWatch)
+- **Databases / Frameworks:** PostgreSQL, SQL Server, DuckDB, MongoDB, Redis, Qdrant, FastAPI, pandas, OpenCV
 
-### White Leaf Public School
+## Projects
 
-**India**
+### [PaymentPulse: Payments Data & MLOps Platform](https://github.com/sisyphus19/PaymentPulse)
+*Python, SQL, DuckDB, scikit-learn, MLflow, Docker, GitHub Actions, AWS*
 
-CBSE — Class XII; **91.60%**
+- **Data Pipeline:** Built an end-to-end data and ML pipeline processing 75K transactions through Bronze/Silver/Gold layers with schema validation, deduplication, quarantine handling, and dimensional modeling.
+- **Data Quality & Controls:** Implemented 14 automated data-quality checks and 7 risk/control checks (100% DQ validation, zero reconciliation delta); automated regression tests in GitHub Actions with Docker.
+- **Model Operations:** Productionized an Isolation Forest anomaly detector with MLflow artifacts, automated validation gates, and PSI-based drift monitoring; designed the AWS deployment (S3, SageMaker Pipelines, Lambda, Step Functions, CloudWatch).
 
-### Indus Valley Public School
+### [AlexandrAI: Microservice Book Recommendation & RAG Platform](https://github.com/sisyphus19/AlexandrAI)
+*Python, FastAPI, Qdrant, Redis, PostgreSQL, Docker, GitHub Actions*
 
-**India**
+- **Retrieval & Ranking:** Built semantic search over 10K books (MiniLM embeddings in Qdrant) with a multi-factor re-ranker blending semantic, genre-affinity, popularity, and recency scores.
+- **Architecture:** Designed six FastAPI services behind a gateway with JWT auth, request-ID tracing, Prometheus metrics, and a Redis-queued LLM worker that falls back to template explanations on timeout.
+- **Delivery:** Dockerized with Compose, wrote Kubernetes/Helm/ArgoCD manifests, and added pytest with GitHub Actions CI.
 
-CBSE — Class X; **95.30%**
+### [Pokémon Blue Reinforcement Learning Agent](https://github.com/sisyphus19/pokemon-blue-ai)
+*Python, PyTorch, Gymnasium, PyBoy*
 
----
+- **Agent:** Built a Dueling DQN pipeline (experience replay, target network, ε-greedy decay) that learns from 84×84 stacked grayscale frames over 9 discrete Game Boy actions.
+- **Environment:** Wrote a custom Gymnasium wrapper over the PyBoy emulator that reads game memory directly for semantic state, avoiding fragile OCR.
+- **Reward Shaping:** Designed a shaped reward for sparse-reward gameplay (tile/map exploration, level-ups, battle wins, badges, faint penalties) with TensorBoard tracking and an evaluation script.
+
+## Experience
+
+### AI Research Intern: Breast Cancer Computer-Aided Diagnosis, LNMIIT
+*PyTorch, computer vision, interpretable ML; first-author manuscript submitted for publication*
+
+- Designed **GrC-CAD**, an end-to-end trainable mammogram classifier combining a five-level CNN encoder with a differentiable Gaussian Information Granule Network for prototype-based, interpretable predictions.
+- Raised MIAS 5-fold CV AUC from 0.794 to **0.833** and cut cross-fold AUC variability by **58%** versus a matched baseline; AUC improved from 0.710 to 0.777 on CBIS-DDSM, with only 0.75% more parameters.
+- Diagnosed and fixed three training failures: distance concentration in Gaussian kernels, BatchNorm statistics mismatch during K-Means initialization, and minority-class collapse from stacked imbalance corrections.
+
+### Software Intern: Industrial Automation
+*Python, SQL, data validation*
+
+- Built Python/SQL workflows integrating SQL Server data and automating extraction, cleaning, transformation, and validation for downstream analysis, using version control and maintainable engineering practices.
+
+### AIML Teaching Assistant, LNMIIT
+*AI/ML laboratory sessions for 60 students*
+
+- Taught and graded Python ML labs spanning classification, regression, clustering, CNNs, time series, search, and probabilistic reasoning.
 
 ## Leadership
 
-### Coordinator, Literary Committee — LNMIIT
-
-*Leadership, event operations, and stakeholder coordination*
-
-* Led planning, scheduling, and cross-team communication for a 30+ member team, coordinating institute-wide events for 500+ participants.
-
-### Associate Coordinator, Counselling Cell — LNMIIT
-
-*Student outreach and peer-wellness initiatives*
-
-* Supported student outreach and coordinated communication to promote awareness of available resources.
+- **Coordinator, Literary Committee** (LNMIIT): led 30+ members; events for 500+ participants.
+- **Associate Coordinator, Counselling Cell** (LNMIIT): ran student outreach and resource-awareness communication.
 
 ---
 
-## Resume
+### Building the PDF from source
 
-📄 [**Download PDF Resume**](./Atharv_Shah_Resume.pdf)
+The LaTeX source needs XeLaTeX and the Latin Modern fonts:
+
+```bash
+xelatex Atharv_Shah_Resume.tex
+```
