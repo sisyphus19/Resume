@@ -4,78 +4,75 @@ Noida, India · [atharv.shah021@gmail.com](mailto:atharv.shah021@gmail.com) · [
 
 📄 **Resume:** [`Atharv_Shah_Resume.pdf`](Atharv_Shah_Resume.pdf) (LaTeX source: [`Atharv_Shah_Resume.tex`](Atharv_Shah_Resume.tex))
 
-📊 **Product Analyst resume:** [`product-analyst/Atharv_Shah_Resume_Product_Analyst.pdf`](product-analyst/Atharv_Shah_Resume_Product_Analyst.pdf) (LaTeX source: [`.tex`](product-analyst/Atharv_Shah_Resume_Product_Analyst.tex))
-
 ---
 
 ## Education
 
 - **The LNM Institute of Information Technology (LNMIIT)**, Jaipur, India
-  *Bachelor of Technology, Communication and Computer Engineering; 2023–2027*
+  *Bachelor of Technology, Communication and Computer Engineering; 2023–2027; CGPA 7.19/10*
 - **White Leaf Public School**, India: *CBSE Class XII; 91.60%*
 - **Indus Valley Public School**, India: *CBSE Class X; 95.30%*
 
-## Technical Skills
+## Experience
 
-- **Languages:** Python, SQL, Bash
-- **ML / AI:** PyTorch, scikit-learn, Computer Vision, CNNs, NLP, RAG, Reinforcement Learning, Anomaly Detection
-- **MLOps / DevOps:** MLflow, Docker, GitHub Actions, CI/CD, Model Monitoring, Drift Detection, Kubernetes/Helm
-- **Data / Cloud:** ETL/ELT, Data Pipelines, Data Quality, AWS (S3, SageMaker, Lambda, Step Functions, CloudWatch)
-- **Databases / Frameworks:** PostgreSQL, SQL Server, DuckDB, MongoDB, Redis, Qdrant, FastAPI, pandas, OpenCV
+### Software Intern, Cleanko India Pvt. Ltd. (May 2026 – Jul 2026)
+
+- **Data integration:** Built Python/SQL workflows integrating SQL Server data for downstream analysis.
+- **Automation:** Automated extraction, cleaning, transformation and validation steps, with version control.
+
+### AI Research Intern: Breast Cancer Computer-Aided Diagnosis, LNMIIT (May 2026 – Jul 2026)
+*PyTorch, interpretable ML; first-author manuscript submitted for publication*
+
+- **Problem framing:** Designed GrC-CAD, a mammogram classifier that explains each prediction through learned prototypes, so clinicians can see why a case was flagged.
+- **Results:** Raised 5-fold AUC from 0.794 to **0.833** and cut cross-fold variability by **58%** versus a matched baseline (CBIS-DDSM: 0.710 to 0.777), with only 0.75% more parameters.
+- **Root-cause analysis:** Traced failing training runs to three separate causes (distance-based kernels losing contrast, a normalisation mismatch, stacked class-imbalance corrections) and fixed each.
+
+### AI/ML Teaching Assistant, LNMIIT (Jan 2026 – Apr 2026)
+*Lab sessions for 60 students*
+
+- **Teaching:** Taught and graded Python ML labs on classification, regression, clustering, CNNs, time series, search and probabilistic reasoning.
 
 ## Projects
 
-### [PaymentPulse: Payments Data & MLOps Platform](https://github.com/sisyphus19/PaymentPulse)
-*Python, SQL, DuckDB, scikit-learn, MLflow, Docker, GitHub Actions, AWS*
+### [PaymentPulse: Payments Analytics Platform](https://github.com/sisyphus19/PaymentPulse)
+*SQL, DuckDB, dbt, Python*
 
-- **Data Pipeline:** Built an end-to-end data and ML pipeline processing 75K transactions through Bronze/Silver/Gold layers with schema validation, deduplication, quarantine handling, and dimensional modeling.
-- **Data Quality & Controls:** Implemented 14 automated data-quality checks and 7 risk/control checks (100% DQ validation, zero reconciliation delta); automated regression tests in GitHub Actions with Docker.
-- **Model Operations:** Productionized an Isolation Forest anomaly detector with MLflow artifacts, automated validation gates, and PSI-based drift monitoring; designed the AWS deployment (S3, SageMaker Pipelines, Lambda, Step Functions, CloudWatch).
+- **Metrics & SQL:** Modelled 75K transactions into a star schema with dbt metric marts and wrote 10 SQL analyses: failure rate by payment method, merchant concentration, spend by customer segment, and hourly peaks for capacity planning.
+- **Data trust:** Added 14 data-quality checks and 7 financial controls, including a zero-delta reconciliation (every raw row loaded or quarantined), with 71 automated tests in CI.
+- **Decision analysis:** Priced fraud-alert policies in £ (missed fraud vs review cost) on a held-out month; alerting cut cost by over 90%, and a more complex rule caught 25% more takeovers but saved nothing on average, so the simpler threshold stayed.
 
-### [AlexandrAI: Microservice Book Recommendation & RAG Platform](https://github.com/sisyphus19/AlexandrAI)
-*Python, FastAPI, Qdrant, Redis, PostgreSQL, Docker, GitHub Actions*
+### [AlexandrAI: Retrieval-Augmented Book Recommender](https://github.com/sisyphus19/AlexandrAI)
+*Python, FastAPI, Qdrant, Redis*
 
-- **Retrieval & Ranking:** Built semantic search over 10K books (MiniLM embeddings in Qdrant) with a multi-factor re-ranker blending semantic, genre-affinity, popularity, and recency scores.
-- **Architecture:** Designed six FastAPI services behind a gateway with JWT auth, request-ID tracing, Prometheus metrics, and a Redis-queued LLM worker that falls back to template explanations on timeout.
-- **Delivery:** Dockerized with Compose, wrote Kubernetes/Helm/ArgoCD manifests, and added pytest with GitHub Actions CI.
+- **Ranking:** Retrieved matches from a 10,000-book catalog by meaning (MiniLM embeddings in a Qdrant vector index), then re-ranked the top 20 on similarity, genre affinity, popularity and recency.
+- **User experience:** Explained each recommendation with an LLM, falling back to template explanations on timeout so users never wait, plus a catalog Q&A answered from book metadata.
+- **Instrumentation:** Split the platform into six FastAPI services with request-ID tracing, Prometheus metrics and Redis caching, so latency and load are visible per service.
 
-### [Pokémon Blue Reinforcement Learning Agent](https://github.com/sisyphus19/pokemon-blue-ai)
-*Python, PyTorch, Gymnasium, PyBoy*
+### [Bengaluru Traffic Demand Forecasting](https://github.com/sisyphus19/bengaluru-traffic-congestion)
+*Python, LightGBM, XGBoost, CatBoost*
 
-- **Agent:** Built a Dueling DQN pipeline (experience replay, target network, ε-greedy decay) that learns from 84×84 stacked grayscale frames over 9 discrete Game Boy actions.
-- **Environment:** Wrote a custom Gymnasium wrapper over the PyBoy emulator that reads game memory directly for semantic state, avoiding fragile OCR.
-- **Reward Shaping:** Designed a shaped reward for sparse-reward gameplay (tile/map exploration, level-ups, battle wins, badges, faint penalties) with TensorBoard tracking and an evaluation script.
+- **Demand signals:** Forecast demand per location in 15-minute slots using lagged and rolling demand, time-of-day and day-of-week patterns, and location–time interactions.
+- **Honest validation:** Used a strict chronological split mirroring the forecast period, fitting encodings and imputation on past data only, so no future information leaked in.
+- **Results:** Tuned three gradient-boosting models with Optuna and stacked them with a Ridge meta-learner (validation R² 0.92).
 
-## Experience
+## Technical Skills
 
-### AI Research Intern: Breast Cancer Computer-Aided Diagnosis, LNMIIT
-*PyTorch, computer vision, interpretable ML; first-author manuscript submitted for publication*
+- **Analytics:** SQL (joins, window functions, star schemas), KPI and metric definition, segment analysis, data quality and reconciliation, demand forecasting, hypothesis testing, cost–benefit analysis, RAG-based ranking
+- **Languages & Libraries:** Python (pandas, NumPy, SciPy, scikit-learn, LightGBM, XGBoost, sentence-transformers), SQL, Bash
+- **Data & Tools:** DuckDB, SQL Server, PostgreSQL, dbt, FastAPI, Qdrant, Redis, Git, GitHub Actions, Docker, MLflow
 
-- Designed **GrC-CAD**, an end-to-end trainable mammogram classifier combining a five-level CNN encoder with a differentiable Gaussian Information Granule Network for prototype-based, interpretable predictions.
-- Raised MIAS 5-fold CV AUC from 0.794 to **0.833** and cut cross-fold AUC variability by **58%** versus a matched baseline; AUC improved from 0.710 to 0.777 on CBIS-DDSM, with only 0.75% more parameters.
-- Diagnosed and fixed three training failures: distance concentration in Gaussian kernels, BatchNorm statistics mismatch during K-Means initialization, and minority-class collapse from stacked imbalance corrections.
+## Leadership & Interests
 
-### Software Intern: Industrial Automation
-*Python, SQL, data validation*
-
-- Built Python/SQL workflows integrating SQL Server data and automating extraction, cleaning, transformation, and validation for downstream analysis, using version control and maintainable engineering practices.
-
-### AIML Teaching Assistant, LNMIIT
-*AI/ML laboratory sessions for 60 students*
-
-- Taught and graded Python ML labs spanning classification, regression, clustering, CNNs, time series, search, and probabilistic reasoning.
-
-## Leadership
-
-- **Coordinator, Literary Committee** (LNMIIT): led 30+ members; events for 500+ participants.
-- **Associate Coordinator, Counselling Cell** (LNMIIT): ran student outreach and resource-awareness communication.
+- **Chess:** 1752 Chess.com rapid rating; regular rapid player.
+- **Coordinator, Literary Committee** (LNMIIT): led 30+ members; ran events for 500+ participants.
+- **Associate Coordinator, Counselling Cell** (LNMIIT): ran student outreach and communication.
 
 ---
 
 ### Building the PDF from source
 
-The LaTeX source needs XeLaTeX and the Latin Modern fonts:
+The LaTeX source compiles with pdfLaTeX (standard TeX Live packages):
 
 ```bash
-xelatex Atharv_Shah_Resume.tex
+pdflatex Atharv_Shah_Resume.tex
 ```
