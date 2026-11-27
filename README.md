@@ -4,6 +4,8 @@ Noida, India · [atharv.shah021@gmail.com](mailto:atharv.shah021@gmail.com) · [
 
 📄 **Resume:** [`Atharv_Shah_Resume.pdf`](Atharv_Shah_Resume.pdf) (LaTeX source: [`Atharv_Shah_Resume.tex`](Atharv_Shah_Resume.tex))
 
+📊 **Product Analyst resume:** [`product-analyst/Atharv_Shah_Resume_Product_Analyst.pdf`](product-analyst/Atharv_Shah_Resume_Product_Analyst.pdf) (LaTeX source: [`.tex`](product-analyst/Atharv_Shah_Resume_Product_Analyst.tex))
+
 ---
 
 ## Education
